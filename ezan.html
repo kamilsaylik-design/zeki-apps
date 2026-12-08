@@ -1,0 +1,69 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zeki Ezan – Datenschutz</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 1rem;color:#1b1f1e;background:#f3f1ec}h1{color:#1f4d3a;font-size:1.6rem;margin-top:2.5rem}h2{font-size:1.15rem;margin-top:1.8rem}table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px solid #d6d2c8;padding:.4rem;text-align:left;vertical-align:top}th{background:#e3efe8}hr{border:0;border-top:1px solid #d6d2c8;margin:2.5rem 0}@media(prefers-color-scheme:dark){body{background:#101413;color:#eceeee}h1{color:#8fd3b0}th{background:#24392f}td,th{border-color:#2f3b37}a{color:#8fd3b0}}</style></head><body>
+<h1>Datenschutzerklärung – Zeki Ezan</h1>
+<p>Stand: 8. Dezember 2026</p>
+<p><strong>Verantwortlich:</strong> Kamil Saylik, Hoffmannstr. 10, 46117 Oberhausen, Deutschland · Kontakt: info@saylik.immobilien</p>
+<h2>Kurzfassung</h2>
+<p>Zeki Ezan sammelt keine personenbezogenen Daten, überträgt nichts an den Entwickler und enthält weder Werbung noch Analyse- oder Tracking-Dienste. Ins Internet geht die App nur für den Koranvers des Tages (api.alquran.cloud), – falls eingeschaltet – die Ezan-Stimme des Tages (GitHub) und – abschaltbar – das Wetter des Tages (Open-Meteo). Für das Wetter wird der eingestellte Ort auf etwa 10 km gerundet übertragen; sonst werden keine Kennungen, kein Standort und keine Einstellungen mitgeschickt.</p>
+<h2>Welche Daten die App verarbeitet</h2>
+<table>
+<tr><th> Daten </th><th> Wozu </th><th> Wo </th><th> Weitergabe </th></tr>
+<tr><td> Ungefährer Standort (nur wenn du „Mein Standort“ tippst) </td><td> Gebetszeiten für deinen Ort berechnen </td><td> nur auf dem Gerät gespeichert (gerundet auf etwa 10 m Breite/Länge als Zahl, dazu der Ortsname) </td><td> keine </td></tr>
+<tr><td> Eingegebener Ortsname bei „Ort suchen“ </td><td> Koordinaten zum Ort finden </td><td> wird an den Geocoder-Dienst des Betriebssystems übergeben, siehe unten </td><td> keine durch die App </td></tr>
+<tr><td> Einstellungen (Ezan an/aus, Methode, gewählte Aufnahme) </td><td> Funktion der App </td><td> nur auf dem Gerät </td><td> keine </td></tr>
+<tr><td> Eigene Audiodatei (falls gewählt) </td><td> als Ezan abspielen </td><td> die App merkt sich nur den Verweis auf die Datei; die Datei bleibt, wo sie ist </td><td> keine </td></tr>
+<tr><td> Gewählte Sprache und Versnummer </td><td> Vers des Tages mit Übersetzung laden </td><td> Abruf bei api.alquran.cloud, Ergebnis des Tages auf dem Gerät </td><td> siehe „Abrufe aus dem Internet“ </td></tr>
+<tr><td> Auf ca. 10 km gerundete Koordinaten des eingestellten Orts (Wetter, abschaltbar) </td><td> Wetter des Tages oben rechts anzeigen </td><td> Abruf bei api.open-meteo.com, Ergebnis bis zu 6 Stunden auf dem Gerät </td><td> siehe „Abrufe aus dem Internet“ </td></tr>
+<tr><td> Ezan-Stimmen des Tages (falls eingeschaltet) </td><td> täglich eine andere Stimme </td><td> Abruf aus einem öffentlichen GitHub-Release, Dateien auf dem Gerät, am Folgetag gelöscht </td><td> siehe „Abrufe aus dem Internet“ </td></tr>
+</table>
+<p>Die Gebetszeiten und die islamischen Feiertage werden vollständig auf dem Gerät berechnet. Hadise und Vornamen sind in der App gespeichert; dafür geht die App nicht ins Internet.</p>
+<h2>Geocoder des Betriebssystems</h2>
+<p>Für „Ort suchen“ und für den Ortsnamen nach „Mein Standort“ nutzt die App die Android-Schnittstelle <em>Geocoder</em>. Auf den meisten Geräten wird diese von Google bereitgestellt; dabei werden der Suchbegriff bzw. die ungefähren Koordinaten an diesen Dienst übertragen. Es gelten dessen Datenschutzbestimmungen (bei Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). Die App selbst sendet nichts.</p>
+<h2>Abrufe aus dem Internet</h2>
+<ul>
+<li><strong>Vers des Tages:</strong> Die App fragt einmal am Tag bei <em>api.alquran.cloud</em> (Islamic Network) den Vers zum Namen des Tages in der gewählten Sprache ab. Übertragen werden nur die Versnummer und die Kennung der Übersetzung.</li>
+<li><strong>Ezan-Stimme des Tages</strong> (Einstellung „Ezan-Stimmen“, nur WLAN oder auch mobil; abschaltbar): Die App lädt im Hintergrund die Aufnahmen für heute und morgen aus einem öffentlichen Release auf <em>GitHub</em> (GitHub Inc., Microsoft) und löscht sie am Folgetag. Mit „Immer die eingebaute Stimme“ lädt die App keine Aufnahmen.</li>
+<li><strong>Wetter des Tages</strong> (Einstellung „Wetter oben anzeigen“, abschaltbar): Die App fragt höchstens einmal pro Stunde bei <em>Open-Meteo</em> (open-meteo.com, Schweiz) das Wetter ab. Übertragen werden nur Breite und Länge des eingestellten Orts, auf eine Nachkommastelle gerundet (etwa 10 km). Wetterdaten: Open-Meteo.com, Lizenz CC BY 4.0.</li>
+</ul>
+<p>Wie bei jedem Abruf im Internet sehen diese Dienste die IP-Adresse deines Geräts und technische Angaben der Verbindung. Die App sendet keine Kennungen, Cookies, Standortdaten oder Einstellungen mit. Es gelten die Datenschutzbestimmungen der Anbieter (<a href="https://alquran.cloud">https://alquran.cloud</a>, <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a> bzw. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a>). Alle Verbindungen sind verschlüsselt (HTTPS); unverschlüsselte Verbindungen sind in der App abgeschaltet.</p>
+<h2>Berechtigungen</h2>
+<ul>
+<li><strong>Internet und Netzwerkstatus:</strong> für die Abrufe oben (und um „nur über WLAN“ zu beachten).</li>
+<li><strong>Ungefährer Standort:</strong> nur auf Knopfdruck, nur im Vordergrund, nie im Hintergrund.</li>
+<li><strong>Benachrichtigungen, Wecker &amp; Erinnerungen, Vollbild:</strong> damit der Ezan pünktlich und auch bei gesperrtem Bildschirm erklingt.</li>
+<li><strong>Vordergrunddienst (Medienwiedergabe), Wach halten, Start nach dem Einschalten:</strong> zum Abspielen des Ezan und um den nächsten Ezan nach einem Neustart wieder zu planen.</li>
+</ul>
+<h2>Speicherdauer und Löschung</h2>
+<p>Alle Daten liegen nur in der App auf deinem Gerät. Geladene Ezan-Stimmen werden am Folgetag automatisch gelöscht, gespeichert bleibt nur der Vers des aktuellen Tages. Alles wird gelöscht, wenn du in den Android-Einstellungen „Speicher leeren“ wählst oder die App deinstallierst. Eine Datensicherung in die Cloud ist abgeschaltet.</p>
+<h2>Kinder</h2>
+<p>Die App richtet sich nicht gezielt an Kinder und erhebt von niemandem Daten.</p>
+<h2>Deine Rechte</h2>
+<p>Da wir keine Daten über dich haben, können wir keine herausgeben oder löschen. Für Fragen erreichst du uns unter der oben genannten Adresse. Du hast das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde.</p>
+<h2>Änderungen</h2>
+<p>Ändert sich etwas an dieser Erklärung, steht die neue Fassung an dieser Stelle mit neuem Datum.</p>
+<hr>
+<h1>Privacy Policy – Zeki Ezan (English)</h1>
+<p>Last updated: 8 December 2026 · Controller: Kamil Saylik, Hoffmannstr. 10, 46117 Oberhausen, Germany · Contact: info@saylik.immobilien</p>
+<p>Zeki Ezan collects no personal data, sends nothing to the developer and contains no ads, analytics or tracking. The app only goes online to fetch two public things: the Quran verse of the day (api.alquran.cloud) and – if enabled – the adhan voice of the day (GitHub), and – unless turned off – today's weather (Open-Meteo), for which the coordinates of your chosen place are sent rounded to about 10 km. No identifiers or settings are sent.</p>
+<ul>
+<li><strong>Approximate location</strong> is requested only when you tap “My location”, only in the foreground, and is used to calculate prayer times. It is stored only on your device.</li>
+<li><strong>Place search</strong> and the place name for your location use Android's <em>Geocoder</em> interface. On most devices this is provided by Google, which receives the search term or approximate coordinates under its own privacy policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). The app itself transmits nothing.</li>
+<li><strong>Settings and chosen audio files</strong> stay on the device; for your own file the app only stores a reference.</li>
+<li><strong>Permissions</strong> for notifications, exact alarms, full-screen notifications, a media-playback foreground service, wake lock and boot completion are used solely to play the adhan on time, including on the lock screen.</li>
+<li><strong>Verse of the day:</strong> once a day the app requests the verse for the name of the day in your chosen language from api.alquran.cloud; only the verse number and translation ID are sent.</li>
+<li><strong>Adhan voice of the day</strong> (setting “Adhan voices”, Wi-Fi only or also mobile data, can be turned off): recordings for today and tomorrow are downloaded from a public GitHub release and deleted the next day.</li>
+<li><strong>Weather of the day</strong> (setting “Show weather”, can be turned off): at most once an hour the app sends the latitude/longitude of your chosen place, rounded to one decimal (about 10 km), to api.open-meteo.com. Weather data: Open-Meteo.com, CC BY 4.0.</li>
+<li>As with any internet request, these services see your device's IP address. All connections use HTTPS.</li>
+<li><strong>Deletion:</strong> downloaded voices are deleted automatically the next day; clear the app's storage or uninstall it to remove everything. Cloud backup is disabled.</li>
+<li>The app is not directed at children and collects no data from anyone.</li>
+</ul>
+<h1>Gizlilik Politikası – Zeki Ezan (Türkçe)</h1>
+<p>Güncelleme: 8 Aralık 2026 · Sorumlu: Kamil Saylik, Hoffmannstr. 10, 46117 Oberhausen, Almanya · İletişim: info@saylik.immobilien</p>
+<p>Zeki Ezan kişisel veri toplamaz, geliştiriciye hiçbir şey göndermez; reklam, analiz veya takip içermez. Uygulama internete yalnızca iki herkese açık içerik için bağlanır: günün âyeti (api.alquran.cloud) ve – açıksa – günün ezan sesi (GitHub) ve – kapatılabilir – günün hava durumu (Open-Meteo; seçilen yerin koordinatları yaklaşık 10 km'ye yuvarlanarak gönderilir). Kimlik veya ayar gönderilmez; bu hizmetler her istekte olduğu gibi IP adresini görür.</p>
+<ul>
+<li><strong>Yaklaşık konum</strong> yalnızca „Konumum“a dokunduğunuzda, yalnızca ön planda istenir ve namaz vakitlerini hesaplamak için kullanılır. Sadece cihazınızda saklanır.</li>
+<li><strong>Yer arama</strong> ve konumunuzun yer adı, Android'in <em>Geocoder</em> arayüzünü kullanır. Çoğu cihazda bu hizmeti Google sağlar ve arama terimi veya yaklaşık koordinatlar kendi gizlilik politikası kapsamında Google'a iletilir. Uygulamanın kendisi hiçbir şey göndermez.</li>
+<li><strong>Ayarlar ve seçilen ses dosyaları</strong> cihazda kalır.</li>
+<li><strong>İndirilen ezan sesleri</strong> ertesi gün otomatik silinir; „Hep yerleşik ses“ seçilirse hiçbir şey indirilmez.</li>
+<li><strong>Silme:</strong> uygulama verilerini temizleyin veya uygulamayı kaldırın. Bulut yedeklemesi kapalıdır.</li>
+</ul>
+</body></html>
